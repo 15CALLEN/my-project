@@ -4,7 +4,7 @@ A simple starter project to get up and running with GitHub.
 
 ## Getting Started
 
-### Prerequsites
+### Prerequisites
 
 - [Node.js](https://nodejs.org/) (v18 or later)
 - npm (included with Node.js)
